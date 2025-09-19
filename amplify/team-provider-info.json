@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-hkmovieapp-dev-d2b44-authRole",
+      "UnauthRoleArn": "arn:aws:iam::727081713662:role/amplify-hkmovieapp-dev-d2b44-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::727081713662:role/amplify-hkmovieapp-dev-d2b44-authRole",
+      "Region": "ap-southeast-1",
+      "DeploymentBucketName": "amplify-hkmovieapp-dev-d2b44-deployment",
+      "UnauthRoleName": "amplify-hkmovieapp-dev-d2b44-unauthRole",
+      "StackName": "amplify-hkmovieapp-dev-d2b44",
+      "StackId": "arn:aws:cloudformation:ap-southeast-1:727081713662:stack/amplify-hkmovieapp-dev-d2b44/1b0eb620-557c-11f0-b494-0277f01bbc1b",
+      "AmplifyAppId": "d2qltl6x429ois"
+    },
+    "categories": {
+      "api": {
+        "hkmovieapp": {}
+      },
+      "auth": {
+        "hkmovieapp71e32375": {}
+      }
+    }
+  }
+}

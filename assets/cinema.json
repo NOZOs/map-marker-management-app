@@ -1,0 +1,1147 @@
+
+    [
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "Shop 1021, Level 1, YOHO MALL I, 9 Long Yat Rd, Yuen Long, 香港",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.4451806,
+                "lng" : 114.0379167
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.44629477989272,
+                   "lng" : 114.0391739798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.44359512010728,
+                   "lng" : 114.0364743201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "MY CINEMA YOHO MALL | 百老匯院線",
+          "photos" : 
+          [
+             {
+                "height" : 3480,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/117086627717834488936\"\u003eSai Ho Luk\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNQl0WXA8RVpP5OwDMIDKoQuJiWLHaBNkgq7emR7YNjN5MhP8PZHEwt0xWtUDswYnQuWygbbnng_9bc9YRCub4eHbYvaRwDGIJWUJdXldJsGYwHdETQqrbSNdS_gvmaFYZwaf07j7IzizZWCb6pT-iAF3snM3f7sG0ZK9IAhRpxvDzbQc-wf09IgLb1GnblTI49TpZyBjKSdFIlMSEjWTaeWNKYkDjQeKbWdAlX-sAt4mBWFrB45ClCBeUyZbbBHu0FKdwLPu9mEnVGz0w7Smx4vbi5fyByDK4bqxRo87MCm6DFokkGtUDFedfVmP8Xp0PgD-pY2r1arSTuO71dsiLvfsUYWZxnjVroIxZT4cl9AjuGXyt3e8aY4x7C7BXXRu_c01YGKnyjL0-3b7TYcclBH6w-uZK6nb_SipYABjjTX-nCvOF_XZx2zWxJrGXce0FLZnPcxaIk3C466BxcspzzpFcjUf7kGeZkw_xjguUgbLLp9kSpRfGZJxyizNk7VPZPiYamH2zedI8vklMYKbZCubfDeSQstGaFd0ULpDRA85ep0xht3iZEtOLFr1p4szMtW1ZQP",
+                "width" : 4640
+             }
+          ],
+          "place_id" : "ChIJOe3nwKjwAzQR7wZ0sFt-hEk",
+          "plus_code" : 
+          {
+             "compound_code" : "C2WQ+35 元朗",
+             "global_code" : "7PJPC2WQ+35"
+          },
+          "rating" : 4.3,
+          "reference" : "ChIJOe3nwKjwAzQR7wZ0sFt-hEk",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 1750
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港天水圍天恩路18號",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.457042,
+                "lng" : 114.003192
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.45879372989272,
+                   "lng" : 114.0049533298927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.45609407010727,
+                   "lng" : 114.0022536701073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "天水圍百老匯戲院",
+          "photos" : 
+          [
+             {
+                "height" : 2988,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/104732482279735146246\"\u003eFanny Ng\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNTu5lrhcnsWW1loVxxJAJPqg1hxx93MEvWh4Ne8PFxqktgK28xIx4R2I_qsnsynW22FZAVPXGAQt5efa_Cv6fatStFWGa-BxtCOsXKjM3kJefIkvyVqDB5z0MHIZq9xSjOv3qbQgSuukmPsNaWRJ_JFAP5CLdfA8sGNkCHt39DT4Tiwn5Q6Bk7iBeNYPhwPy8xypHDCJCr2FL-U6RLcgxqVCUP_lKVtShPlAyMmkcUd-18_PUpvYaA_JbtJ9pE-HrUC5K54QuEOrdxaXxwUNriuMHkjGkxtZpdaa5wYymGAoDcTnlJ4vDLMVz7JfcN-igCAH_m2u57F6SO3vYTt7m7Zzr2UYS5Up4t4eaXzljeT6LPpU-KGA7xoQ2VXtWg78M6yAcV84frh-lNwa4fgI3quKKdkZOTdvdqct6W2bgi8aa6u8VC3-iNCIiNHM_MWsYLeHtynnryM2ZaPeI7F2hzwvVBrg0jge3dmW4-18l0bzJWkMrjQKYhJ6N0-wREK-MGJiduLcfA-mI6xtld6LKLHH5IU4Oy1qyXwStUpOamNh0FXbogN2Y-3nx3pgsTGG7WzlpFR",
+                "width" : 5312
+             }
+          ],
+          "place_id" : "ChIJh-Bh0ofwAzQRV8lIzny6mww",
+          "plus_code" : 
+          {
+             "compound_code" : "F243+R7 天水圍",
+             "global_code" : "7PJPF243+R7"
+          },
+          "rating" : 3.8,
+          "reference" : "ChIJh-Bh0ofwAzQRV8lIzny6mww",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 1046
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "2/F, New Town Mansion Shopping Arcade, 2 Tuen Lee St, Tuen Mun, 香港",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.3907858,
+                "lng" : 113.9782193
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.39233862989272,
+                   "lng" : 113.9795161298927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.38963897010728,
+                   "lng" : 113.9768164701073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "英皇戲院 (新都商場)",
+          "opening_hours" : 
+          {
+             "open_now" : true
+          },
+          "photos" : 
+          [
+             {
+                "height" : 3002,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/105841491900986987220\"\u003e英皇戲院 Emperor Cinemas\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNTHwIGEzZjMMjYo4o6hdEFra98JLkWucIdL7ntzjfSuzbCjGKYIxLqmjJRzCm6UG3ej5beZNZLqN-RqJJ8PaCHclAx6E1vA_2fwaI3oTNX8xM7wLnvPT6veQd-gKTGR8jdhtnVnAPrTCa6JD4s3-rHnP6LUhGiRKPESqPDPiUpuwqwF0MG9paizOv81AXqykT9Hh84bzXrJCLR5xCqISEnOuX0HhgiecBLzZ5UJYGMMxo2LR3Q36pIM4qzaHKVjW6B2I2XeVZSRT45CeueySk0W9qUkEAwwbM_DhpszPjvdT_6B",
+                "width" : 4500
+             }
+          ],
+          "place_id" : "ChIJ_TRqPRb7AzQRqcXoZW1eaQU",
+          "plus_code" : 
+          {
+             "compound_code" : "9XRH+87 屯門",
+             "global_code" : "7PJM9XRH+87"
+          },
+          "rating" : 4.1,
+          "reference" : "ChIJ_TRqPRb7AzQRqcXoZW1eaQU",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 1336
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港油麻地眾坊街3號",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.3106914,
+                "lng" : 114.1689221
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.31188177989272,
+                   "lng" : 114.1704205298927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.30918212010727,
+                   "lng" : 114.1677208701073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "百老匯電影中心",
+          "photos" : 
+          [
+             {
+                "height" : 3456,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/112909992423016483667\"\u003eG Tang\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNQEMgVBe6AkR9bEGaOtQun7mQgrBbCsYdqTtMUZaLjm8-LAr2ba9m45EQ5-5kZYAlEWqqOp6wJZ95L-KGcH9TVwipOhiQpH_PlNSCSVVf-RBFcwjszHXivp76tBIoaLW826TqcWEZgdPjRlRTO2zhjLDvtcRIYHw6tpmtZmghRSen6qN2lBn-rZpK9KGrYKSy-gap1EIli9KCNxW7IXlQG_2qKP8cW54r1pXpAZ3t477rZsfeJw_00L5mpcF_vJ1jIcbypS9kEz5o3gFrvK58hPseFD2Q24PDF6hj1kgaKDlFG1A8hsTR2gp9QufVFH6WKbipmCH81xMjZeANw8fesXjAkmupr5ISEEjOcim_orYuIbTcPtXknZhOSouD6k27B8RNkfVT52E9oKSZ24u7M8OkjqsJlrgg8WOJAUVYmtfbV2X0Pw4oFSsVQkfHeFur3GqCLo9h_NCD1I92Rm4hegzR7e6HUc3xLLRmXvGt2sA3GqDzijjwcPW4Q3Tti0WH8c5yqR3Uckn2fjtdBxM46C3XJp91io4xLgt5l5BwEiFeiQJKJvF5eY7wU_fA-tpOQdGcHoPU5aBQ",
+                "width" : 4608
+             }
+          ],
+          "place_id" : "ChIJx4ava8AABDQRaoXfGdkhXsg",
+          "plus_code" : 
+          {
+             "compound_code" : "8569+7H 油麻地",
+             "global_code" : "7PJP8569+7H"
+          },
+          "rating" : 4.3,
+          "reference" : "ChIJx4ava8AABDQRaoXfGdkhXsg",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 2790
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "3, 1號 Tuen Shun St, Tuen Mun, 香港",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.3934946,
+                "lng" : 113.9765306
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.39490112989272,
+                   "lng" : 113.9779056798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.39220147010728,
+                   "lng" : 113.9752060201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "嘉禾StagE",
+          "photos" : 
+          [
+             {
+                "height" : 2332,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/111846166957826855295\"\u003eAndy Mok\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNSSXMaPzkS_zOKSABrqFqgM0CbYGe8trxp0wb0-hlckNvdjFNRtUq_UNCEAGm7zSnMnSE36yi-BtBara9ybjltE3Of3O4AZgHJK-Usc-pk9sAkcNpv1AY2PV3hRMNJR3BdFiakt_CvfF6lcnfQHaFZ4GB6J73XTM6zPR_bEp4uVn8wr8bxiPUcBsLA3WrvRvB5Bg6tYAxqX2Og_owwUx5x9nrt-5zmbBUDrYtR8JN78Kw9qbtDLqCLxHz49eYw9kGSk9M4bo3I-ezoCwFrz-uh7bLe2eW95tYERFLwTrvNQNAHOY0T9mysb0vvMIPZ6kUrsbmXf-cS92HDzIlTUZxvJQPb4_nCxp8TiC4sM9WkgX-TOUxt1j7OpdOR9VOXV7w2E9Z1gWRe1Nt0kDflNilDSJ_41FAul0FSmaoNIEmuhRlC-iMcY0TsGGV72E51u6gOfxmjz73V_TnUfpZGA-IPoamJNsd82YqlyLcS80dyvyZ_Ktbq2L7yQ-UQVwTzmg82N87aTeEDzrTXV_R8C41M0sZoiO2igLAMx_bkmIgSXmmboxgj3OmYJ9n5B_qksGnqLrx2z",
+                "width" : 4515
+             }
+          ],
+          "place_id" : "ChIJiQreaD37AzQR_nypmVH3FzU",
+          "plus_code" : 
+          {
+             "compound_code" : "9XVG+9J 屯門",
+             "global_code" : "7PJM9XVG+9J"
+          },
+          "rating" : 4.1,
+          "reference" : "ChIJiQreaD37AzQR_nypmVH3FzU",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 647
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "G/F, 巴黎倫敦紐約戲院購物中心117-157 Tuen Mun Heung Sze Wui Rd, San Hui, 香港",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.3985502,
+                "lng" : 113.9745037
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.39992197989272,
+                   "lng" : 113.9759604798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.39722232010728,
+                   "lng" : 113.9732608201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "巴黎倫敦紐約米蘭戲院",
+          "photos" : 
+          [
+             {
+                "height" : 1800,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/113759100425740669427\"\u003ekeung chi\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNTwZW0ftIeyzhLtMdO8qMqsUoSJPCYrKqrqCl3Bhq9WG2BWu48p6T8WvEx5uxerYHC1u8RZW12BJyYgsZ0PoD7RePS4T98c_94la8enryou09pcRDuNnDqVnk9x8tI18kHynQac-vVnkmsZaRPV1YCDqIEALgkjJPDaMXsr65WFfWU3RdTujMDwqblmEkn0oPLT1advZXKhySGCMxy6UaMn_Rjgpi2KsyP0t-HyDcNxlloRuFOKFPpZvASTgcQT0zmCGmLGNo6bXH2PTWdf7SMJYq1w8bDppFw_7jybfFXMpQ2nN9rgxPOrFP6gCEu0Or3n-pPUqCumURQ59Tq8w_5_gT1SbLdtd0_fYIm-1COnqnY9p9cru7eNVXV0GWDk1l4sISxiQvAHHvAWtg3ek4zCNAPMi3h84wBKr5QJOW6Xvko67qJf0JKf_In1BLJ-IRZX9GPWQAoBBGOK4NwuFFDjXGeKmXySXXWwOYkZmmKt1kd2P-meGQB9EYfbLTg9M8lwdpxZbzxOF7R8K4yyItmdOOVsh1oqII8vtfYu_65EXTGjNGpADkhuEXbZrSYUhefvUqI2",
+                "width" : 4000
+             }
+          ],
+          "place_id" : "ChIJH4oUViL7AzQRt03IvO2CW3c",
+          "plus_code" : 
+          {
+             "compound_code" : "9XXF+9V 新墟",
+             "global_code" : "7PJM9XXF+9V"
+          },
+          "rating" : 3.8,
+          "reference" : "ChIJH4oUViL7AzQRt03IvO2CW3c",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 2570
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港尖沙咀彌敦道63-67號7樓",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.297025,
+                "lng" : 114.1718959
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.29838182989272,
+                   "lng" : 114.1734013298927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.29568217010728,
+                   "lng" : 114.1707016701073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "英皇戲院 (iSQUARE)",
+          "photos" : 
+          [
+             {
+                "height" : 3024,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/115646348204798558428\"\u003eW Jenkin\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNQ0wkQIBD1tVJO1EiJgKDi6x_Oi8UBVf1SmdXxYxslkJjgs1qqE05wGolxdAysEvq8wDb4EvMwk7ooD4INXnMH3lUx-nFH1ywy3OvmO3kwGGo9c2d1mIPUDzF9lrLlh3IJqAAsVJOavRx-HIZG11Gx4a1GdAs0u9GfdC-_wB_t7B6m62uRc_Vqo1herPUEa5eA5HL6-o6MACSGKFgUimJiDEMeCHI4vXBaRgnAaJU77oJnK-ejlk3REdxWzsjgojPD1oaoBDxVQ7IUe67ml5wxTOIuVxFCo7KTrNUVXTTBF2QfGRiyqXm-Mg_fsL_fbrWznVhPojkZc_yyCSH02lb8K8X3BeOPkBEarepPd2v75IvtSCZ9KMfUYwv3vog-spgRzIyGyDGZeK52vTN5H9UV5GWGQ8FN06ghyCgNqBCdc67TZyxCx_Fcfls29bW8dTh6gO-Xjo3jUGLamfn7guLFofVmnWkbBjKroHgPCbj5nK3DigmLwy2cWQXNgcjTLAvcMpV908uGCgTBYwFZ8sU9wgE46TQOB0lLZFp7WP0jx9Hrm2XxtHHyBhOayVXt_7x_pjg",
+                "width" : 4032
+             }
+          ],
+          "place_id" : "ChIJz12XMtIBBDQRi1F-jtT6CUc",
+          "plus_code" : 
+          {
+             "compound_code" : "75WC+RQ 尖沙咀",
+             "global_code" : "7PJP75WC+RQ"
+          },
+          "rating" : 4.2,
+          "reference" : "ChIJz12XMtIBBDQRi1F-jtT6CUc",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 888
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港新墟屯門鄉事會路136號",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.3988195,
+                "lng" : 113.9754456
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.40018492989272,
+                   "lng" : 113.9767154298927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.39748527010728,
+                   "lng" : 113.9740157701073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "凱都戲院",
+          "photos" : 
+          [
+             {
+                "height" : 3024,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/108071108879294198602\"\u003eWong Andy\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNQtNAHKNiEbXf7CcRaCCkuBmol2CoDngkS7SzAPSuiogjRozT1CA0-bd0bHB4dgAi8D-vF2IEBv4hQqaHEhgWUzb5FhqS-CLh3sRtvet-vxr69StPPkWwwJpw18338D1MsSGA4SjNbbkk7rKaf5ihJizzOAlMCxmOxYxl3WJByjVwHDyuAFgf_xlAsX3dyxQhP6IfYnN96RIkS6qUv6t7Q90W5ajRA86xgGNLpiCxp5ExuByU-8mCZq_SOsffJ4URvQx7twG8M-6Rq2Q6Qk-gFPaZvLfIeFwcPqMwMDyInnkQ2XjPRFFZCxJP2mz5TKeut6S_uCT2O223S6rmSS7MF-3ATZ5Y_Bp-UqqLcv5M6vKAXpSC_gOVo3CMfJLmmXF9sKza_mLBNwUaRi6kXOHmw6qyNBm1MKzye2nqMemlegvDKHncOGn9ifLhP0NZtY12EiE76l741tZrvELAZcaPc4EA_opbGGKGldLLmq0zHwR5hYZRzgWjuhxkAIvzWA6kcI3jdyK2slC1Ygd413KzcQeBT3RWTKwbT1cwEfGmNKakiIwGi9naBx8y3EQogBTtOsb_Qn",
+                "width" : 4032
+             }
+          ],
+          "place_id" : "ChIJC7q3XSL7AzQRjyRbYLvm1jo",
+          "plus_code" : 
+          {
+             "compound_code" : "9XXG+G5 新墟",
+             "global_code" : "7PJM9XXG+G5"
+          },
+          "rating" : 4.1,
+          "reference" : "ChIJC7q3XSL7AzQRjyRbYLvm1jo",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 988
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "Level 4, K11 MUSEA, Victoria Dockside, 18 Salisbury Rd, Tsim Sha Tsui, 香港",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.2943715,
+                "lng" : 114.1744016
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.29590362989272,
+                   "lng" : 114.1757881298927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.29320397010728,
+                   "lng" : 114.1730884701073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "K11 Art House",
+          "photos" : 
+          [
+             {
+                "height" : 3456,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/115492681519969245286\"\u003eRoy Chan\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNQgX52F8XAMs3GfpjkXSyCulQPzYcXbvDOsDtL0wsua_jaG1m_387RVWdefFGlXZzHCyteUp6LG1A2j_YacFcA19Kxs3wYpPlArTgKeHOG165Ar2z3ys9Z_5e1ACOcXYDz_gEaKV_x5OjaavS1xB7jo1jO_zo2qXPlBpVGU76KaqoFWSLPQuufK56BCBrvjK2_y226TBurX_JArHgiDPOytCvMfvvm1Odp8zf340uj9gyaGPAiaRE1Oc9057ZYxPxzDOtR4psIDxRqK7djDyiS-TN4pNofv5s-Uk4CLMcLySgqcOhgb50dPbf2q27uMns7RxP8VlrfNCkrI0Zn4xPRV0xqH_VRj6ZIxUoARPFQG9dyWy16r3VPb9U0UR03_tL0SuhLzHgVLlp-q-Y0hefcqFKmpOl2ECL4a3c4i8Xom1xnj13mUPiX-Vz67xT9vq6McqIy7gYLuMj5YoyGdcmf8gf5orsHJR6S2Re6zTgs7OkWSlg6t2sq5qOjU5sTsewJQoIoiNl0ixSLOqht_8VmqGJbx-8FY8rlyolriCN3AFQTdrL0v7j97dAVG6GRQj6bIaK8Y",
+                "width" : 4608
+             }
+          ],
+          "place_id" : "ChIJ--M7hvEABDQR70f6IwcEHFA",
+          "plus_code" : 
+          {
+             "compound_code" : "75VF+PQ 尖沙咀",
+             "global_code" : "7PJP75VF+PQ"
+          },
+          "rating" : 4.4,
+          "reference" : "ChIJ--M7hvEABDQR70f6IwcEHFA",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 1633
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港西九龍 Austin Rd W, 1號Shop 2130, 2/F, Elements",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.3040112,
+                "lng" : 114.1628462
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.30538092989272,
+                   "lng" : 114.1642051798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.30268127010727,
+                   "lng" : 114.1615055201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "Premiere Elements",
+          "opening_hours" : 
+          {
+             "open_now" : true
+          },
+          "photos" : 
+          [
+             {
+                "height" : 2268,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/100160851447931270620\"\u003eki chan\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNTP6hZWvXCHGJiBObAoB-WNlerLlYHv1TuzAvuVlWgG6j2GJ_wpfjzG_chyy8u7YU23ccniLAP3wzb6BjVm95Z2Szz7LfM5mmZW5UlzUN3mUFXrukTr4wYC8wKxpMk7YpkytKKkxuPlUfrUGncwvBwlUsXpvausklkESreOGk2FvIAsrxK263DOrgQ9zQrjiWMsL0MCwa-AgD4TROwKv1OCKhoNPFiU7JMiUq5tISkvsaeQk1jHAVp6-PNncuSwVsathKYN5S5q4sdHACe8QuhldsJpTlwXc4rr64DWnUs7Uqb1abJtoIK8FPrQFmUq5xlOjs0VFclRwIoXltxhd5GHTuHMXCrS26jjfIyBpJq6Z5ORV4gtmpkg2B89zMyPoTRdslCyxwXjnVdMy5Kn-gcguB8_dgBYYUwSer9CDfDQ2tKMTnklrW_4sKKb402Fo9s9G_uyzzwBoQTj1klj1iAt2dla-zP-aNtDInmt54ei5kYbOzEpJVx4DGL9NCgDR7uOY-Uqw3N8_Ux9XIh8MU1R6JPLAA1_HroLOBYHPB9Aqh2zJ-5YtqKFeXTTOxFw5QuS3j9p",
+                "width" : 4032
+             }
+          ],
+          "place_id" : "ChIJ97sqGawBBDQROqmKHnmqiiA",
+          "plus_code" : 
+          {
+             "compound_code" : "8537+J4 西九龍",
+             "global_code" : "7PJP8537+J4"
+          },
+          "rating" : 4.3,
+          "reference" : "ChIJ97sqGawBBDQROqmKHnmqiiA",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 1011
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港荃灣大壩街4-30號",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.3711324,
+                "lng" : 114.1110914
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.37216537989272,
+                   "lng" : 114.1122518798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.36946572010728,
+                   "lng" : 114.1095522201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "荃灣百老匯戲院",
+          "photos" : 
+          [
+             {
+                "height" : 3024,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/116900606946831472135\"\u003eEric Lau\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNSGJ756EF2krRErqXvNAM73Nb4zHrbuOTtGrLlV9nByKMmCnytLi7s1j6O2y_6bNxZueDPqXfnnsBM-OmEVbJHzsbyPvxLV5AcZ6gBrOxiViUacaoh6EHn1Xp2Fhwv2yt-u6hpI_zy_coCG4Vl6_uZq9cA1YHcMsDr-k_GeFqxIjrgQaY0po5gn1Db84JYIxGsFDxizJNVzVomOfBrRBRwjbvn1kjOpSXv7_MDkgnGoXEJwSr23gvIh_NY-4AjauB7T2X9PCTbyz7_E_RsADVK80xa2EQ0lGlwn1qDjKbikvx0-SEB6J-im0QN6T1jAYmbmu-g3EvDgVvwVhSR0BzhLXuA8N-XHW9MJGEP_kq1qGiuNAhR7s3sikcuJOWN3NIGqPZbyTOaWmWeURhNG-d_Juw24LzUu3Z2dDhDTels57g8E1xz9_iOolyww8QJpf3kk6mzwYmxZttkpiTQwcP7R-JaFiWlp_WxJWyIGYPTPC3A6rkb-ojn57yirxdv5aRcZP23P9nsKbCeKwrqmmYixb_gx0UeVcu7gDz0W4yTmmv2uThIcneto05XEJszbrQ3ZgVdcd3HXEvSe1mWBsHxB_1EvLA",
+                "width" : 3780
+             }
+          ],
+          "place_id" : "ChIJadthA-_4AzQR3RlwIzo5qqA",
+          "plus_code" : 
+          {
+             "compound_code" : "94C6+FC 荃灣",
+             "global_code" : "7PJP94C6+FC"
+          },
+          "rating" : 3.9,
+          "reference" : "ChIJadthA-_4AzQR3RlwIzo5qqA",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 697
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港太古城道18號HK Hong Kong IslandCityplaza",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.2856337,
+                "lng" : 114.2175951
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.28725977989272,
+                   "lng" : 114.2189508798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.28456012010728,
+                   "lng" : 114.2162512201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "MOViE MOViE Cityplaza",
+          "photos" : 
+          [
+             {
+                "height" : 747,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/100681659161188229170\"\u003eCheungKKAnthony\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNQJjLCG9ipKhmGc1Gcd9GgwVvDso_F--LweOaQ9bvmJeHPGGJ2r-I4c6umzvv85VPwy_LMz5oAViSa27XP2fG4Br3d2_H1jl8m0T0jStlNEb6iXjkUTfkr1gelSkcU2KLQeiAvE398P80g0Mpc11TJRLdPREV3cn_xRvEuuRTIZ0V8ZjlcTE3nnVJhZzRahtYLhV0VgI4FSh4ZGbFV0OyTdGvNghZ_eQ3aUI2g7yXNiPRcH-J_h-KogSxLr7UtuRcRtipjuBBM2BQwMk1WIexaX2goKTXI1AdsAh1JRKhIok_WibMXX2NtsWS5EX1hA_o44J2tK3WE3e2QiyYOZQ_XlFzvJlmsuUIvVdCdQBW7aIeAZ322qmgQLZh11lxCsKTMbLKbUJCUm4sVqsfKkjVMsOOfLswhmrZXg6ceuaZncSTzp5E_ec5pSH-y4T32YK1ztIObUZeIxBgj7hh6f6dcxXsZRFG3-WJ_zKHbkCQa4VpBubeteQcohO9vhhto1vGSYHhDgJzYQKR4Ayq9t5e4ulNa3aEHAPPutt-DeW0d3Fd9bVyjW04P6Nw8xXqTOG6zVBXCwys91LA",
+                "width" : 1600
+             }
+          ],
+          "place_id" : "ChIJ5RRpbHMBBDQRbyoCWA242ao",
+          "plus_code" : 
+          {
+             "compound_code" : "76P9+72 鰂魚涌",
+             "global_code" : "7PJP76P9+72"
+          },
+          "rating" : 4.3,
+          "reference" : "ChIJ5RRpbHMBBDQRbyoCWA242ao",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 1859
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港金鐘One Pacific Place 88 Queensway",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.2775885,
+                "lng" : 114.1664429
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.27893282989272,
+                   "lng" : 114.1676520798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.27623317010728,
+                   "lng" : 114.1649524201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "MOViE MOViE 太古廣場",
+          "opening_hours" : 
+          {
+             "open_now" : true
+          },
+          "photos" : 
+          [
+             {
+                "height" : 3096,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/110004054555574723590\"\u003eTommy Vercetti\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNT_M2ujaagLrDQ-PRSlpFaH-gtx83cLCW8HQ6e1CFutUeZdUtL6_7-hWWuGAEeQkKhwnnVft0BTFO5_zMuMVn2N3X_0eSrhlbMsiN1QSOS8VO9aLeHQIf5QSPQlqtz-NWOD0Y--3-_mpkWzHY7Lphzq-XB_Hhts_UVbUCU7QFCMCYd0b8IpS0IRQAH6hhWJHBl8HwJr2YZIXWl4CsQzalHBBJbOOrfuVaHWkBcYua88g9nd-acCUnyKWUB2wqfKw-CnCCpZwvofaBrr9B_Ev6VkcDBH3K57xrXSdEhjMa8-g7oOSMm9UFgrgJ8V5GlJxJRqXa4F3IUhtMZNZDNcLzwa24dSYn_XQ__jSwHTBriYns0ILP2a1O_-RxmjY1PoRY7kpJ0YnwVfx9kr91avyYhrrxSacJSmYkTcZppekx24nU23gIQ2JMUkK0BHYcpig04m9SQk02OQqyoBpzdKln215a6SVGFJR7uabtvOmES1tsOir20ZKTsZNDaB115nqvnArY-YJ6IJuQFfF5JwcSChw019TVTpJLGKPYlzBj4ZyZm6344h0Z5BZxHsGClR6v3OROD4Q-jYuQ",
+                "width" : 5504
+             }
+          ],
+          "place_id" : "ChIJVVUFvGcABDQRXJ1HCEzdPvo",
+          "plus_code" : 
+          {
+             "compound_code" : "75H8+2H 金鐘",
+             "global_code" : "7PJP75H8+2H"
+          },
+          "rating" : 4.4,
+          "reference" : "ChIJVVUFvGcABDQRXJ1HCEzdPvo",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 809
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港堅尼地城吉席街2號",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.2833316,
+                "lng" : 114.1290413
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.28456917989272,
+                   "lng" : 114.1303860298927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.28186952010728,
+                   "lng" : 114.1276863701073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "高先電影院",
+          "opening_hours" : 
+          {
+             "open_now" : true
+          },
+          "photos" : 
+          [
+             {
+                "height" : 3072,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/106098533838512483813\"\u003eEric Liu\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNTjH1-D61Of9lLwqWX08BvLTs-FQ6RumgsAkyRejwiQ9dDrSJKWmADR1E9jLuZxwETxwj5iTGj3M3h7XECw5Ha0rLjd2BsZ9xPjp5Bx7AkmPQDtDV4Bc82JsWWZ1DOwPbFh-X33oJTjGe589jz_HoYzIueKBP_sM69mFi1LjBl-lQi0JzSqR8ZdLuz3l19QcT2NwRhI_rYC4muw82GCiHqbNlNK4a7ZYOgVAx1uc0MALeTTQnaQdDEaIUIg5qYURTmlUXt-XdAwEWGbth8v1z_8xuETVl2fIgDvEJpNG_QyYWiktMfQlzR9QLh7zZFm3Pj5Jjq90PH0vqSYB52hMTdXjvpa2Ogm7WLJRKgEb9UIX2plfwQ56VbZJY759mNTWENa7Z9aP8AE-Sd5Ypt_96Ecl33Yzj6VqjN3DpaLjXKL8UCXsl_qbP5ZCj6eKdUGvTGOxhYpIkc_eMPjiuNff8081WrRed-kq4tO39Tfqc3NFv93rtkmY8rRvDxhtfcc_7CjG9D9ZZZ16Vp-7WTtIbLPeVGvmELr0SsbM7agELNcpe9VeM3h63JLfa7dkoyaa12tVH8E6l-Kfg",
+                "width" : 4080
+             }
+          ],
+          "place_id" : "ChIJ_bVFWTD_AzQRJCwg2jEIa9Y",
+          "plus_code" : 
+          {
+             "compound_code" : "74MH+8J 堅尼地城",
+             "global_code" : "7PJP74MH+8J"
+          },
+          "rating" : 4.4,
+          "reference" : "ChIJ_bVFWTD_AzQRJCwg2jEIa9Y",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 578
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "Shop 1058B, 8 Finance St, Central, 香港",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.2855689,
+                "lng" : 114.1581225
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.28660277989272,
+                   "lng" : 114.1591444298927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.28390312010728,
+                   "lng" : 114.1564447701073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "PALACE ifc",
+          "opening_hours" : 
+          {
+             "open_now" : true
+          },
+          "photos" : 
+          [
+             {
+                "height" : 3000,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/114578185639470448391\"\u003ep\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNSU9SbHECTbfRvbW9Oj3Z67SSAS6whxHVtlXi4DwQ7cJPPErv85NRRBs-4HQAYdmeYVDgeo_ZeXyWoNdfL-TFCQ45jC1XhXD2m5WOPjygn8T3Ima9Jeho_gYX0khPed3tmzSMKlunB8P7xWdEytUYF26Nyk8plHoOV8UBxh_tLH_TNWWgNnnF_xHXKRlDxx4oKoNmnzoU2N4DidkN-Of7TOdK0Q7OLJd1OqdY5GaihzD4ow0VZMdatskEWdpRowbgUue_OcHncROuRXZsk83mYbd1Vu-Liejr91sYQcEz85ydoD2A_QZRyPXesTRk22l7mDQ7l1vmoySZfeFh08WkKbJmYs4Nd7V_BDpXSt9QEtDkztPppAUoz9HGAUcd9_Pg-cYJkovlBHrru1tCTDOw0kSc2CuFyFBFXzTnd4sBXVdVF75cORjYskmoD_SvtlQe-b2K714DlzFH9cZM3aoLHcL83HeVh6UOzkUIV7JryC0q-LO0gCzJQTBxUc5KOkf5LJ-az7Y1MzZEFXYz7ECcIe_pPwhtElBhkea5FGieyR1UVmfwhIVJEgBLt6Lk12Axa5lnl8Wq1gGQ",
+                "width" : 4000
+             }
+          ],
+          "place_id" : "ChIJVUgF_mIABDQRugB9O7ysjyc",
+          "plus_code" : 
+          {
+             "compound_code" : "75P5+66 中環",
+             "global_code" : "7PJP75P5+66"
+          },
+          "rating" : 4.3,
+          "reference" : "ChIJVUgF_mIABDQRugB9O7ysjyc",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 727
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港荃灣青山公路 - 荃灣段396號",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.376553,
+                "lng" : 114.1120931
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.37775467989272,
+                   "lng" : 114.1139088798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.37505502010728,
+                   "lng" : 114.1112092201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "Candy Park by Cinema City",
+          "photos" : 
+          [
+             {
+                "height" : 3004,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/115706954366670141541\"\u003eKa Chun Lee\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNTlMEbZvSk2SP3_XJHI_HQdJk2fVy1xmaF2SmIhXRWmgfF7dNgI9Qkoj4WRSSxEXmUo-CR1UsisRxD1PGSxTii93wrgUTVOnfb3ubF5dTN1HWceJ2vBQActA6V7OCfaTsrqSUZG-cbnqgx_ADLrPPHrsNEU1wtc777u85TYkqquuP_L_OfAFjkSGJM0F0Gdzh9o3DNdkdPRgx6qaG7wx7waiAEC7oZpEV4bO6S2LmJezUwnl9MW1_sxw6zOCKhlcBmt5r6fmnguBV_bSe3eXSveL9dRfiz_4ktlFE1LgsIwUypNt7hvmDimYwlZwD2Wz4ebeWh9nvfr2vTcWPCtbIZfinnKcGvAGABRljSxnHsVCSlmMBGiXUYR0l7VLTCHWOvuA4QyczeDSDa0_f0x9TIkaS7y6HxpFnPey5rJGb8fScWpfMZBH-WmfUEDG-uKFppe3Gc5J4tYHdfUbJU3kG_DQMpA-MqoM8G-6Somuvu_lor8MfQaMXAWN-GM69YrkMBY_H8k9AuYTDq1Aq8HeCzXm4KtgDbC8C7viERyJmdfoBE5kw_vgs8mYZIXBkVCsiUb9YxN",
+                "width" : 5325
+             }
+          ],
+          "place_id" : "ChIJva5ApvH4AzQRVngWeipa1PQ",
+          "plus_code" : 
+          {
+             "compound_code" : "94G6+JR 荃灣",
+             "global_code" : "7PJP94G6+JR"
+          },
+          "rating" : 3.9,
+          "reference" : "ChIJva5ApvH4AzQRVngWeipa1PQ",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 863
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港葵涌興芳路223號",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.3574418,
+                "lng" : 114.126197
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.35879007989273,
+                   "lng" : 114.1275278298927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.35609042010728,
+                   "lng" : 114.1248281701073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "葵芳百老匯戲院",
+          "photos" : 
+          [
+             {
+                "height" : 3024,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/116342207242348296818\"\u003eRonald Yu\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNS9dCVm72EuOPA0KcE3ovCw9V1NXkTmnI_mmCCCodSCEQCfDBmLVAze7Ahv2ZucN1NgmRtNBTFWwssdo9-5sphWiFauHpYvoSJnMq3Mq2nac8xvuY4_TQuQ1ckmj74ZkUHkEKCoOZBI5ygP6AvMylG6kz7TsgaAGMPTOuhkaly-TzGwhe9fG_j_UlsrZmlwnJrP3ewIE1I8FM7VU9ZEol1ZJu0cbwdwutSVoYXfe8G7RS2vLhZQ-adKamO8D6LHF3VKcdL5YCUcsHQtzw1YKy0O9-4WOJwaFdxcll41E-i1xvy6o-9TtGF3nDs8suzIsVwbo-FGfMUJ26K9HXue-uVmIH8ACY13Yz3Dy9EMuVxWJ84V-pxvl26suKvw09mmwAtH8KaNhl1xOIxSwEUW9BG4ZPlvaOrzy0eDPbueahO2mLcCvDoscKK6K7lpqs5_umfyR8u9ZgSk0HV90myZ8cGbF4pENU0nw6hKEe7M2WKxTWicZwhEiiIBvTZUtxAanvw0_lUvHxzIAzXIe86R9MREMG3cJQtH65HZGpBoZgp0F5L8N6aSaSHpLc8cSuFdMEnydR5q",
+                "width" : 4032
+             }
+          ],
+          "place_id" : "ChIJZaWoK7z4AzQRGXNmgHVmhvo",
+          "plus_code" : 
+          {
+             "compound_code" : "944G+XF 葵涌",
+             "global_code" : "7PJP944G+XF"
+          },
+          "rating" : 3.9,
+          "reference" : "ChIJZaWoK7z4AzQRGXNmgHVmhvo",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 816
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "3-4/F, 娛樂行30 Queen's Road Central, Central, 香港",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.2814761,
+                "lng" : 114.1564394
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.28290527989272,
+                   "lng" : 114.1579031798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.28020562010727,
+                   "lng" : 114.1552035201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "英皇戲院 (娛樂行)",
+          "opening_hours" : 
+          {
+             "open_now" : true
+          },
+          "photos" : 
+          [
+             {
+                "height" : 3024,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/114405588108677579693\"\u003eCandy Can\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNThGgoDsBf7arPutRPALUCh3HG_nuW4Ws2TBhgtNmXOCIcXG_Ifed0pIVVGpflA0JxrUQRCPi8CyVWD497BRpJu4zOGF-YBUwXxVndFfjH0BUehO40TX3xxPvF0iqWFwyGhLxHyQXC7J9NWAscXpv7bevtXC7w0er5J7bURMG2g3xmMomYUJt7YhWcSmwpjSTDWZL7c_8jOe0ljjb-l5xY1r4Z_5XfNu8L5MxQaa4Z7Fk9ooSP4ktSIHlckuXzACgnLhjzzfgJyuNBjiwvw9egC2tI9PcAC5sKPuIeIdZsQMi1d0_W6Q6QPYkrDqd3qXccZ-BF2PpbzP023IDJBkZ8TOo6-33aAHU-UStXhQADqnrebBm79c9aKR29AVNObQGlY-ylJsXsEKbaFVr0YRH6semP719Uz94fvBDwsP1AvZX7t8weLumoCnIMvfOPsdASZg822X6nlRxL4MUbDHH3Mrlr3utupMtSGsgusa8VUltOi78bbpCFCPHH3hxfUkbBp1nJktG_2wdGTJlDcwSXXyCL1fRN01hFp5EEQ2Y0ibvuU5T1h_iEqetL7odSHIYJP0w",
+                "width" : 4032
+             }
+          ],
+          "place_id" : "ChIJ5RaayGQABDQRIXFrSNbX7ys",
+          "plus_code" : 
+          {
+             "compound_code" : "75J4+HH 中環",
+             "global_code" : "7PJP75J4+HH"
+          },
+          "rating" : 4.3,
+          "reference" : "ChIJ5RaayGQABDQRIXFrSNbX7ys",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 742
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港鋼綫灣數碼港道100號数碼港",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.2610726,
+                "lng" : 114.1294841
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.26216024999999,
+                   "lng" : 114.13342865
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.25884965000001,
+                   "lng" : 114.12816925
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "MCL 數碼港戲院",
+          "photos" : 
+          [
+             {
+                "height" : 3024,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/115707891557282529383\"\u003eJimmy Kwok\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNRf0usVfwTt4ow8I2Bf9pTF0SV-bB7L9iyziM2LFznoCq8AoReGxviIcfneToxFdb01mRu9DvkK1teoGyi01GW3M1_pXX8s9gSsxfU6a_Yk18L6Q3Hvck38veUX38ybe3xOlTaJPC5zFgT75xGFUaWnzwmtTU1ql3B-XBVLfMEmfzm8tDHn9sxDP4_9nUv7axShB8MEA5dVpaZycFRZRc77I3fLjkQzYTftcBq4lEw3pfdVN4UTMyU2IUATRhOtIfRLDLx7wlZmllbxEA-LVdnATzKr-yGUlxHam_soiGnajkXCjoGX-EgxutXH9IOziR8Uwl3sa85gwGBHcnl97x7El86fblsj9NO8kIhWsA80x1anV5XiQJnrRmwwI1Pk4CwKlJT6eCfrVdX0USJuP1AmOeGjpLu8ZNhNTZAkIFE26jQgclLkowX2kXqgU5lY786BiD8hkQk_RccWxvZ2Bg5IIXL1jZ2GEIVPnhBwKmC4pCb_OIO7VjcFALgg2CtqhteVKghYy3vZXHcCWWc0hHn6qa-OqJxk8-ERlirO19qYP1Xk9D_-aSBz0Pn1nMZo00JwKk5YLfoemg",
+                "width" : 4032
+             }
+          ],
+          "place_id" : "ChIJ2SvPuOX_AzQRX-_KKPBhgIQ",
+          "plus_code" : 
+          {
+             "compound_code" : "746H+CQ 鋼綫灣",
+             "global_code" : "7PJP746H+CQ"
+          },
+          "rating" : 4.3,
+          "reference" : "ChIJ2SvPuOX_AzQRX-_KKPBhgIQ",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 830
+       },
+       {
+          "business_status" : "OPERATIONAL",
+          "formatted_address" : "香港旺角上海街朗豪坊商場",
+          "geometry" : 
+          {
+             "location" : 
+             {
+                "lat" : 22.3179137,
+                "lng" : 114.1687442
+             },
+             "viewport" : 
+             {
+                "northeast" : 
+                {
+                   "lat" : 22.31933527989272,
+                   "lng" : 114.1701992798927
+                },
+                "southwest" : 
+                {
+                   "lat" : 22.31663562010728,
+                   "lng" : 114.1674996201073
+                }
+             }
+          },
+          "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/movies-71.png",
+          "icon_background_color" : "#13B5C7",
+          "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/movie_pinlet",
+          "name" : "Cinema City 朗豪坊",
+          "photos" : 
+          [
+             {
+                "height" : 1960,
+                "html_attributions" : 
+                [
+                   "\u003ca href=\"https://maps.google.com/maps/contrib/114791177452199252373\"\u003eKK\u003c/a\u003e"
+                ],
+                "photo_reference" : "AXQCQNToNOk6GQ6COhnDf9dtzKtiY6lqWYUGbHs1bpUjPHgXu5RtQcUb7Ja6Rr1kqbutpSJPr1suPS9H8lgAXeb9qF5lH71I6SxHOWow7Rnpxl8D-YIxn0GQ55YYDgqptzBimPlTPHL6lbb1VgnOeUwmgPX4vbD5t8JB3-Dbi-PHeZPEXJDPQPOVAEj3JXIVfZEQoKNpe-wXhZRVeDaqfxqAPri-Ptx1lmyxOUg9A88d7AoXllA0NCGgo_NFIznheBNCYS1ASmycpOXR7kUsShSsZP4nJWe4cBfOg_RoB0jL5d6Irr1AfAnWQyytrFisWTYV4VuEsOq_8v4qIRJh5eM95clHNF4w1PYD7ZnM8sDHSAs-dn29T6ZkeF1tjoav7REClQIwkMyAJgmsXuHMWT7V4AUETgIIy0fWd1TegP6enApjxSvhqTVk7w5VsrLEsUV8-2EydrVW7V3MGyfqX-rYDnULA80LTxzYgU16jDBTTXUgWJPkX-g0GmJYv15jRIddphr1klwu0unFgKfTAfK5AHkUjNkwCg7Pq8hRGvD3fzsSa-KgmKkxWo4ZnRvycprj6bsEnNyMrEiEwQ",
+                "width" : 3841
+             }
+          ],
+          "place_id" : "ChIJtyyLkccABDQRI8zdUDGsZdM",
+          "plus_code" : 
+          {
+             "compound_code" : "8599+5F 旺角",
+             "global_code" : "7PJP8599+5F"
+          },
+          "rating" : 4,
+          "reference" : "ChIJtyyLkccABDQRI8zdUDGsZdM",
+          "types" : 
+          [
+             "movie_theater",
+             "point_of_interest",
+             "establishment"
+          ],
+          "user_ratings_total" : 2336
+       }
+    ]
