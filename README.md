@@ -56,13 +56,7 @@ A React Native Expo application for discovering movie theaters and cinemas in Ho
    ```bash
    npx expo start
    ```
-
-5. Run on your preferred platform:
-   - Press `i` for iOS simulator
-   - Press `a` for Android emulator
-   - Press `w` for web browser
-   - Scan QR code with Expo Go app on your device
-
+   
 ## Project Structure
 
 ```
@@ -115,14 +109,6 @@ npm run lint
 # Reset project (removes example code)
 npm run reset-project
 ```
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ## License
 
